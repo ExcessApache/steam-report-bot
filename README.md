@@ -7,12 +7,12 @@ Telegram бот для отправки жалоб на недобросовес
 📦 Установка
 Клонируйте репозиторий:
 
-bash
+
 git clone https://github.com/ExcessApache/steam-report-bot.git
 cd steam-report-bot
 Установите зависимости:
 
-bash
+
 pip install -r requirements.txt
 Установите ChromeDriver:
 
@@ -20,7 +20,7 @@ pip install -r requirements.txt
 
 Или установите через пакетный менеджер:
 
-bash
+
 # Для Ubuntu/Debian
 sudo apt-get install chromium-chromedriver
 
