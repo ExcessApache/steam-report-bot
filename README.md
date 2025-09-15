@@ -1,63 +1,54 @@
 # Steam Report Bot by ExcessApache
+
 Telegram бот для отправки жалоб на недобросовестных игроков в Steam.
 
-⚠️ ВАЖНОЕ ПРЕДУПРЕЖДЕНИЕ
-Использование этого бота может нарушать правила Steam. ExcessApache не несет ответственности за возможные блокировки аккаунтов. Используйте только для образовательных целей и реальных нарушений.
+## ⚠️ ВАЖНОЕ ПРЕДУПРЕЖДЕНИЕ
 
-📦 Установка
-Клонируйте репозиторий:
+Этот бот создан для образовательных целей. Использование может нарушать правила Steam. ExcessApache не несет ответственности за возможные блокировки аккаунтов.
 
+## 📦 Установка
 
+1. Клонируйте репозиторий:
 git clone https://github.com/ExcessApache/steam-report-bot.git
 cd steam-report-bot
-Установите зависимости:
 
+2. Установите зависимости:
 
 pip install -r requirements.txt
-Установите ChromeDriver:
 
-Скачайте с официального сайта
+3. Установите ChromeDriver
 
-Или установите через пакетный менеджер:
-
-
-# Для Ubuntu/Debian
-sudo apt-get install chromium-chromedriver
-
-# Для Windows (через Chocolatey)
-choco install chromedriver
-⚙️ Настройка
-Создайте бота через @BotFather в Telegram
-
-Получите API токен
-
-Отредактируйте файл config.py:
+4. Настройте config.py:
 
 python
-BOT_TOKEN = 'your_bot_token_here'  # Токен от @BotFather
-STEAM_LOGIN = 'your_steam_login'  # Логин Steam аккаунта НЕ ИСПОЛЬЗУЙТЕ ОСНОВНОЙ STEAM АККАУНТ
-STEAM_PASSWORD = 'your_steam_password'  # Пароль Steam аккаунта
-MAX_REPORTS = 3  # Максимальное количество жалоб за раз
-DELAY_BETWEEN_REPORTS = 10  # Задержка между жалобами в секундах
-🚀 Запуск
+BOT_TOKEN = 'your_bot_token'
+STEAM_LOGIN = 'your_steam_login' НЕ ИСПОЛЬЗУЙТЕ ОСНОВНОЙ STEAM АККАУНТ
+STEAM_PASSWORD = 'your_steam_password'
+
+🚀 Использование
+Запустите бота:
+
 bash
 python bot.py
-📝 Использование
-Начните общение с ботом командой /start
+Начните диалог с ботом командой /start
 
-Отправьте ссылку на Steam профиль нарушителя
+Следуйте инструкциям
 
-Укажите количество жалоб (рекомендуется не более 3)
+📝 Функции
+Отправка жалоб на Steam профили
 
-Укажите причину жалобы
+Настраиваемое количество жалоб
 
-Подтвердите отправку
+Безопасная обработка ошибок
 
-⚠️ Ограничения
-Желательно 3 жалобы за раз
+🔧 Технологии
+Python 3.8+
 
-Обязательная задержка между запросами
+Telebot
 
-Требуется ручное подтверждение каждой жалобы
+Selenium WebDriver
 
-Создано ExcessApache для борьбы с нечестными игроками 🎯
+Chrome/Chromium
+
+🆘 Поддержка
+По вопросам обращайтесь к ExcessApache через Issues.
